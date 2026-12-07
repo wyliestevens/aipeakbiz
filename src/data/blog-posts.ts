@@ -16368,6 +16368,197 @@ These are the coldest contacts on your list. They showed interest at some point.
       },
     ],
   },
+  {
+    slug: "five-touch-follow-up-system-contractors",
+    title:
+      "The 5-Touch Follow-Up System That Turns Dead Leads into Booked Jobs",
+    excerpt:
+      "Most contractors follow up once and move on. Research shows 80% of sales close after five or more touches. Here&rsquo;s the exact sequence &mdash; with real scripts &mdash; that turns silent leads into paying customers.",
+    metaDescription:
+      "Learn the 5-touch contractor follow-up system with real scripts. Research shows 80% of sales need 5+ touches — turn dead leads into booked jobs without being pushy.",
+    date: "2026-12-07",
+    author: "Wylie Stevens",
+    readTime: "10 min read",
+    category: "Revenue Recovery",
+    keywords: [
+      "lead follow-up system contractors",
+      "how many times contractors should follow up",
+      "contractor follow-up sequence",
+      "automated lead follow-up service business",
+      "turn dead leads into booked jobs",
+      "contractor follow-up scripts",
+    ],
+    heroImage:
+      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&h=630&fit=crop",
+    heroImageAlt:
+      "Contractor checking messages on smartphone &mdash; representing lead follow-up automation for service businesses",
+    content: `<p>Most contractors follow up once. Some follow up twice. Research from Marketing Donut found that 80% of sales require five or more follow-up touches to close &mdash; and 48% of salespeople never follow up at all after the first attempt. For contractors, this gap between how many times it takes to close a lead and how many times most contractors actually try is where $20,000 to $50,000 in annual revenue quietly disappears.</p>
+
+<p>The leads that went silent after you sent the estimate aren&rsquo;t necessarily saying no. Most of them are saying &ldquo;not right now&rdquo; &mdash; and they&rsquo;re waiting for a reason to come back. The contractor who shows up at the right moment with the right message is the one who books the job.</p>
+
+<p>The 5-touch follow-up system gives you a structured, repeatable approach to converting silent leads without being pushy, without burning relationships, and without spending hours manually tracking who to contact and when.</p>
+
+<h2>Why Leads Go Silent (and Why It&rsquo;s Not Rejection)</h2>
+
+<p>When a prospect stops responding after an estimate, most contractors interpret it as a no. That interpretation is usually wrong.</p>
+
+<p>Consider what&rsquo;s actually happening on the homeowner&rsquo;s end. They called you on Tuesday during their lunch break. You sent the estimate Wednesday morning. By Wednesday afternoon, they had a school pickup emergency, a work deadline, and their spouse asking about dinner. Your estimate email is now three pages down in their inbox. They didn&rsquo;t reject you &mdash; they got distracted.</p>
+
+<p>The commercial property manager comparing bids from three contractors isn&rsquo;t ignoring you either. They&rsquo;re running the numbers, waiting for the third bid, talking to their board, or waiting until their fiscal quarter starts next month. They&rsquo;re not done deciding.</p>
+
+<p>Industry data supports this: studies consistently show that only 2% of sales close on the first contact. The other 98% require multiple touchpoints. The question isn&rsquo;t whether to follow up &mdash; it&rsquo;s whether you have a system to do it without consuming your day.</p>
+
+<h2>What the Follow-Up Data Actually Says</h2>
+
+<p>The numbers on contractor follow-up behavior are stark:</p>
+
+<ul>
+<li>48% of contractors and salespeople never follow up after the first attempt (Invesp Research)</li>
+<li>80% of jobs require 5 or more touchpoints to close (Marketing Donut)</li>
+<li>Only 10% of sales professionals make contact more than 3 times before giving up</li>
+<li>The average consumer takes 3 to 7 touches before making a purchasing decision</li>
+</ul>
+
+<p>Put those statistics together and a pattern emerges: most contractors are stopping at exactly the point where the sale would have happened. The competitor who follows up five times isn&rsquo;t being aggressive &mdash; they&rsquo;re just showing up at the moment the prospect is finally ready to decide.</p>
+
+<p>For service businesses specifically, the opportunity is amplified by the fact that your competition is even worse at follow-up than the average business. Most small contractors follow up once or twice and move on. That means a contractor who systematically follows up five times has an almost unfair advantage in a market where the bar is set so low.</p>
+
+<h2>The 5-Touch Follow-Up System</h2>
+
+<p>This system works for new inbound leads, estimate follow-up, and past customer reactivation. The timing and scripts differ slightly, but the structure is the same: each touch serves a specific purpose and is calibrated to where the prospect is in the decision process.</p>
+
+<h3>Touch 1: The Same-Day Response (Within 30&ndash;60 Minutes)</h3>
+
+<p>The first touch isn&rsquo;t a follow-up &mdash; it&rsquo;s the initial response. It&rsquo;s listed here because it sets the entire sequence in motion, and the speed of this response determines whether the later touches have any chance of working.</p>
+
+<p>Research from the Lead Response Management Study found that responding to a new lead within 5 minutes makes you 100 times more likely to reach that prospect compared to waiting 30 minutes. For contractors, this means the moment someone calls and doesn&rsquo;t reach you, texts your business, or submits a web form, the clock starts running.</p>
+
+<p>Touch 1 script (sent within 30 to 60 minutes of inquiry):</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; this is [Your Name] from [Company]. Thanks for reaching out about [Service]. I&rsquo;d love to get you on the schedule for a free estimate. What does your week look like? I have openings Tuesday and Thursday morning.&rdquo;</blockquote>
+
+<p>Notice what this message does: it creates urgency by offering specific availability. It doesn&rsquo;t ask a vague &ldquo;want to talk?&rdquo; question that invites a vague response.</p>
+
+<h3>Touch 2: The Day-Two Phone Call Attempt</h3>
+
+<p>If the prospect hasn&rsquo;t responded to your initial text by the following morning, you make a phone call. Not a voicemail &mdash; a live attempt, ideally mid-morning (9:30 to 11 AM performs best for reaching people who work traditional hours).</p>
+
+<p>If you don&rsquo;t reach them, leave this voicemail:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; this is [Your Name] from [Company], following up on the [Service] inquiry you submitted. I&rsquo;ll send you a text as well so it&rsquo;s easy to reply whenever you have a moment. Looking forward to connecting.&rdquo;</blockquote>
+
+<p>Always mention you&rsquo;re sending a follow-up text. This bridges the call with the next touch and signals that you&rsquo;re professional and persistent without being repetitive.</p>
+
+<h3>Touch 3: The Day-Four Value Text</h3>
+
+<p>By day four, the prospect knows you&rsquo;re interested. What they don&rsquo;t know yet is whether you understand their situation. Touch 3 shifts from &ldquo;are you ready to book?&rdquo; to &ldquo;here&rsquo;s something useful.&rdquo;</p>
+
+<p>Touch 3 adds value rather than just checking in. For a roofing company:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; still following up on the roof inspection we discussed. We&rsquo;ve seen a lot of storm damage in [Area] recently &mdash; here&rsquo;s what to look for before the next rain: missing shingles, granule buildup in gutters, and flashing around chimneys and vents. Happy to take a look if you want a professional opinion. Reply YES if Thursday at 10 AM works, or let me know what does.&rdquo;</blockquote>
+
+<p>For an HVAC company during fall:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; following up on the HVAC estimate. Quick note: most heating systems that fail in December show warning signs in October &mdash; unusual noises, uneven heating in different rooms, or higher utility bills than last year. If yours is showing any of those, it&rsquo;s worth getting it checked before we hit the cold stretch. I still have Tuesday morning open if you want to get ahead of it.&rdquo;</blockquote>
+
+<p>The value-add positions you as an advisor, not just another contractor chasing a sale. It also gives the prospect a reason to respond even if they haven&rsquo;t made a decision yet.</p>
+
+<h3>Touch 4: The Day-Seven Decision Check</h3>
+
+<p>By day seven, most prospects who are going to decide have enough information to decide. Touch 4 is a brief, low-pressure check-in that gives them an easy off-ramp either way.</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; I know timing isn&rsquo;t always right. Still happy to get you squared away on the [Service] when you&rsquo;re ready. If you&rsquo;ve decided to go in a different direction, no worries at all &mdash; just let me know so I can free up that slot. If you&rsquo;re still interested, I have an opening this week. Either way, just reply and I&rsquo;ll get out of your inbox.&rdquo;</blockquote>
+
+<p>The &ldquo;no worries if you&rsquo;ve gone elsewhere&rdquo; language is intentional. It removes pressure and often triggers a response from leads who weren&rsquo;t sure how to tell you they were still interested. Sometimes the response is &ldquo;actually, can you do next week?&rdquo;</p>
+
+<h3>Touch 5: The Day-Fourteen Re-Engagement Message</h3>
+
+<p>Two weeks after the initial inquiry, a lead that hasn&rsquo;t responded is either very busy, comparing options, or waiting for a budget trigger. Touch 5 is your final attempt, and it works best when it includes something that changes the equation &mdash; a time-limited offer, new information, or a low-commitment next step.</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; last check-in on the [Service] estimate we prepared for you. We&rsquo;re running our seasonal availability until [Date], after which our booking lead time extends to 3&ndash;4 weeks. If you want to get on the calendar before that, I can confirm your estimate and lock in your spot today. Otherwise, feel free to reach out when the timing is right &mdash; we&rsquo;ll be here.&rdquo;</blockquote>
+
+<p>This message works because it creates genuine urgency without manufacturing a fake deadline. If you actually do book out 3 to 4 weeks in advance during peak season, this is simply true &mdash; and the prospect benefits from knowing it.</p>
+
+<h2>Why Most Contractors Can&rsquo;t Do This Manually</h2>
+
+<p>Read through the five touches and you can see the problem: executing this across 20 to 30 open leads at any given time is nearly impossible for an owner-operator running a service business.</p>
+
+<p>You&rsquo;re on a job site on Tuesday. The Day-4 follow-up for the lead who called on Friday is due, but you&rsquo;re knee-deep in a repair and you don&rsquo;t have the mental bandwidth to pull up your contact list and remember which message to send to which person. By Thursday, you&rsquo;ve missed the window. By the following Monday, the lead has gone to your competitor who actually had a system.</p>
+
+<p>This is why <a href="/ai-chatbot">automated follow-up systems</a> exist. When a new lead comes in, the system automatically queues the entire 5-touch sequence. Each touch fires at the right interval with the right message &mdash; without any manual action from you. You focus on running jobs; the system handles follow-up in the background.</p>
+
+<p>Contractors who implement automated follow-up sequences consistently report two outcomes: their lead response rate improves immediately because Touch 1 fires within seconds instead of hours, and their overall close rate increases within 30 days as previously &ldquo;dead&rdquo; leads begin responding to Touches 3, 4, and 5.</p>
+
+<h2>What to Expect When You Implement This</h2>
+
+<p>The numbers vary by trade, job type, and average ticket size, but most contractors who switch from ad-hoc follow-up to a structured 5-touch system see the following:</p>
+
+<ul>
+<li><strong>Close rate improvement:</strong> 15 to 30 percentage points on cold inbound leads. A contractor closing 25% of estimates today typically reaches 35 to 45% with consistent follow-up.</li>
+<li><strong>Response rate from &ldquo;dead&rdquo; leads:</strong> 10 to 20% of leads that went silent after the first touch will respond when they receive Touches 3, 4, or 5.</li>
+<li><strong>Time to first response:</strong> With Touch 1 automated, average response time drops from 2 to 8 hours to under 2 minutes &mdash; the most significant single change for close rate.</li>
+</ul>
+
+<p>To put dollar figures on it: a contractor who sends 15 estimates per month with an average job value of $3,500 and currently closes 25% earns $13,125 per month from estimates. Improving that to 35% means $18,375 per month &mdash; an additional $5,250 monthly, or $63,000 per year, generated purely from better follow-up discipline.</p>
+
+<h2>Applying This to Past Customers and Unsold Estimates</h2>
+
+<p>The 5-touch system isn&rsquo;t just for new inbound leads. The same framework applies to:</p>
+
+<ul>
+<li><strong>Unsold estimates from the past 12 months:</strong> Pull every estimate that didn&rsquo;t close and run a compressed 3-touch version of this sequence. Many of those prospects still have the problem you estimated for &mdash; they just haven&rsquo;t solved it yet.</li>
+<li><strong>Past customers due for recurring service:</strong> Instead of a sales sequence, this becomes a maintenance reminder sequence. Timing the touches to their service cycle (annual or seasonal) keeps you in front of past customers before they forget to call.</li>
+<li><strong>Referral follow-up:</strong> When a past customer refers someone to you, a structured follow-up sequence ensures that warm lead doesn&rsquo;t go cold before you book the job.</li>
+</ul>
+
+<p>The <a href="/database-reactivation">database reactivation</a> service builds this structure into your past customer and dormant lead list at scale &mdash; not just for new leads, but for the entire backlog of relationships your business has built over the years.</p>
+
+<h2>Start with Touch 1</h2>
+
+<p>If you&rsquo;re not running any structured follow-up system right now, the highest-leverage place to start is Touch 1: automate your first response to every new inbound lead so it fires within 60 seconds instead of 2 hours. That single change, before you build out the rest of the sequence, produces measurable close rate improvement within the first week.</p>
+
+<p>From there, build Touches 2 through 5 into your workflow one at a time. By the time all five are running, you&rsquo;ll have a lead follow-up engine that works in the background regardless of how busy your job sites are.</p>
+
+<p>Not sure how much revenue you&rsquo;re currently losing from leads that go silent? <a href="/free-assessment">Take the free two-minute revenue assessment</a> to get a dollar figure on your current follow-up gap &mdash; and a recommendation for which touch to build first based on your trade and call volume.</p>
+
+<p>For contractors who want to see the full revenue picture before committing to a system, the <a href="/blog/ai-revenue-recovery-service-businesses-guide">complete guide to AI revenue recovery</a> covers follow-up automation alongside the other four major revenue levers that service businesses consistently overlook.</p>`,
+    faqs: [
+      {
+        question:
+          "How many times should a contractor follow up with a lead before giving up?",
+        answer:
+          "Research from Marketing Donut shows that 80% of sales require five or more follow-up touches to close. For contractors, the practical answer is to follow up at least five times over a two-week window before moving the lead to a dormant category. The sequence above uses Days 1, 2, 4, 7, and 14 &mdash; each touch serves a different purpose and reaches the prospect at a different stage of their decision process. After five touches without a response, move the lead to a 90-day re-engagement list rather than discarding it entirely. Many prospects who go fully silent on a 2-week sequence will respond to a re-engagement message 90 days later when their timing has changed.",
+      },
+      {
+        question:
+          "What&rsquo;s the best way to follow up with a contractor lead without being annoying?",
+        answer:
+          "The key is making each follow-up touch feel like a service rather than a sales push. Touch 1 is fast and helpful. Touch 3 adds real value &mdash; a tip, a seasonal reminder, or a relevant observation about their situation. Touch 4 gives them a low-pressure off-ramp. When prospects feel like you&rsquo;re trying to help them make the right decision rather than just trying to close, the follow-up feels welcomed rather than intrusive. The contractors who get labeled as annoying are usually the ones who send five identical &ldquo;just following up&rdquo; messages &mdash; repetition without added value is what turns follow-up into harassment.",
+      },
+      {
+        question:
+          "What time of day gets the best response rate for follow-up texts to contractor leads?",
+        answer:
+          "For residential homeowners, the highest response rates for text messages come between 6 PM and 8 PM on weekdays &mdash; after work, before bed, when people are checking their phones. Mid-morning on Saturdays (9 to 11 AM) also performs well for homeowners. For commercial prospects like property managers or business owners, mid-morning weekday texts (9:30 to 11 AM) and early afternoon (1 to 2 PM) outperform evening sends. The consistent finding across service businesses is that Monday mornings underperform and Friday afternoons have the lowest response rates. If you&rsquo;re automating your follow-up sequence, most good systems let you configure delivery windows so messages don&rsquo;t arrive at 6 AM or midnight.",
+      },
+      {
+        question: "How do I know if a contractor lead has already hired someone else?",
+        answer:
+          "You often won&rsquo;t know unless they tell you &mdash; and most prospects who hire a competitor never bother to let you know. This is actually a reason to run the full 5-touch sequence even when you&rsquo;re not sure: Touch 4 specifically invites the prospect to let you know if they&rsquo;ve gone elsewhere, which turns an unknown into a resolved status. Among leads that do respond to Touch 4, a portion will say they went with someone else &mdash; which at least closes the loop. The rest who respond to Touch 4 without saying they hired someone else are still in play. Practically speaking, if a lead has completely ignored five touches over two weeks, add them to a 90-day re-engagement list rather than discarding them.",
+      },
+      {
+        question: "Can I automate contractor follow-up without sounding robotic?",
+        answer:
+          "Yes, if the scripts are written correctly from the start. The messages in a well-built automated sequence should read like something you&rsquo;d actually write yourself &mdash; short sentences, specific details pulled from the contact record (name, service type, area), and language that matches how you talk to customers in person. Using first names, referencing the specific service they inquired about, and including local references makes automated messages feel personal. The messages that read as robotic are usually the ones written generically without any personalization fields. The scripts above are designed to work in any automated system that supports basic merge fields.",
+      },
+      {
+        question:
+          "What close rate improvement should a contractor expect from a structured follow-up system?",
+        answer:
+          "Most contractors who switch from ad-hoc follow-up to a systematic 5-touch sequence see their estimate close rate improve by 15 to 30 percentage points within 60 days. A contractor closing 25% of estimates today typically reaches 35 to 45% with consistent automated follow-up. The improvement is concentrated in two places: faster initial response (Touch 1 alone can add 5 to 10 percentage points by reducing the speed-to-lead gap) and recovery of leads that went silent after the first touch. The exact improvement depends on your trade, average job value, and how poor your existing follow-up discipline is. Contractors who have been following up once and giving up tend to see the most dramatic improvement because they&rsquo;re starting from the worst baseline.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
