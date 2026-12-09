@@ -16559,6 +16559,207 @@ These are the coldest contacts on your list. They showed interest at some point.
       },
     ],
   },
+  {
+    slug: "contractor-communication-scripts-templates",
+    title:
+      "Contractor Communication Scripts: What to Say Before, During, and After Every Job",
+    excerpt:
+      "Most contractors wing their customer communication. The ones who build repeat business and consistent referrals use the same scripts, the same timing, and the same follow-up sequence on every single job.",
+    metaDescription:
+      "Proven contractor communication scripts for every job phase — inquiry response, estimate follow-up, job confirmation, completion, review request, and 12-month re-engagement.",
+    date: "2026-12-09",
+    author: "Wylie Stevens",
+    readTime: "10 min read",
+    category: "Revenue Recovery",
+    keywords: [
+      "contractor communication scripts",
+      "customer communication templates contractors",
+      "contractor text message templates",
+      "what to say to customers service business",
+      "service business communication system",
+      "contractor follow-up scripts",
+    ],
+    heroImage:
+      "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=1200&h=630&fit=crop",
+    heroImageAlt:
+      "Contractor on phone reviewing messages &mdash; representing customer communication systems for service businesses",
+    content: `<p>Most contractors communicate the same way they did when they started: answer the phone when it rings, call back when they remember, send the estimate when they get around to it, and hope the customer leaves a review. That approach works fine until the business grows past what one person can track in their head. After that, communication becomes the main reason contractors lose jobs they should have won, customers they should have kept, and reviews they should have earned.</p>
+
+<p>The contractors who build loyal, repeat customer bases aren&rsquo;t necessarily better at the actual trade work. They&rsquo;re better at communication &mdash; and they achieve it through consistency, not superhuman effort. They use the same scripts, the same timing, and the same follow-up sequence on every job. Some do it manually with reminders in their phone. The ones scaling past three trucks automate it.</p>
+
+<p>This post gives you the communication framework and the scripts. What you do with them &mdash; whether you send them manually or run them through an automated system &mdash; is up to you.</p>
+
+<h2>Why Contractor Communication Breaks Down</h2>
+
+<p>Owner-operators running service businesses are managing five things at once: job scheduling, crew management, job site quality control, customer calls, and their own tools and equipment. Communication falls through the cracks because it&rsquo;s the least immediate problem in the moment. When you&rsquo;re knee-deep in a repair and your phone rings with a new lead, the instinct is to finish what you&rsquo;re doing and call back later. &ldquo;Later&rdquo; often means two to four hours, by which time the lead has already called a competitor.</p>
+
+<p>When an estimate goes out, there&rsquo;s no reminder to follow up, no trigger to check back in, and no system to track who&rsquo;s seen it and who hasn&rsquo;t. When a job wraps up, the focus shifts immediately to the next one, and the satisfied customer who would have left a glowing review never gets asked.</p>
+
+<p>The pattern is consistent across trades: roofers, HVAC companies, plumbers, and general contractors all report the same breakdown points &mdash; initial response time, estimate follow-up, and post-job retention. These aren&rsquo;t skill gaps; they&rsquo;re system gaps. And they&rsquo;re fixable with scripts and timing.</p>
+
+<h2>Before the Job: Inquiry to Signed Agreement</h2>
+
+<h3>Script 1: Initial Inquiry Response (Send Within 5 Minutes)</h3>
+
+<p>The most critical communication in any contractor&rsquo;s business happens before the job ever starts: the response to a new inquiry. Research from the Lead Response Management Study found that contacting a lead within 5 minutes makes you 100 times more likely to reach them compared to waiting 30 minutes. Within an hour, the odds drop dramatically.</p>
+
+<p>When a new lead calls and doesn&rsquo;t reach you, or submits a web inquiry, this text goes out immediately:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; this is [Your Name] from [Company]. Thanks for reaching out. We&rsquo;d love to help with your [Service] project. What&rsquo;s your availability for a quick call or on-site estimate this week? We have openings Tuesday and Thursday morning.&rdquo;</blockquote>
+
+<p>Notice the specifics: a named availability rather than &ldquo;let me know when you&rsquo;re free.&rdquo; Vague questions get vague responses. Specific options get decisions. If you can&rsquo;t respond this fast manually, an <a href="/ai-voice-assistant">AI voice assistant</a> or <a href="/missed-call-text-back">missed call text-back system</a> fires this response automatically within seconds of a missed call or web form submission.</p>
+
+<h3>Script 2: Estimate Follow-Up (Send 48 Hours After Quote)</h3>
+
+<p>After an estimate goes out, most contractors wait to hear back. The problem is that most homeowners are juggling their own lives and forget to respond &mdash; not because they&rsquo;re not interested, but because your email got buried. This message goes out 48 hours after the estimate:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; following up on the estimate we sent for your [Project]. Happy to answer any questions, walk through anything on-site, or adjust the scope if needed. What&rsquo;s your timeline looking like?&rdquo;</blockquote>
+
+<p>Keep it short. The goal of this message is to restart a stalled conversation, not to re-sell the estimate. A second follow-up at day seven and a final one at day fourteen round out a complete estimate sequence &mdash; more on that in the <a href="/blog/five-touch-follow-up-system-contractors">5-touch follow-up system guide</a>.</p>
+
+<h3>Script 3: Job Confirmation (Send 24 Hours Before Start)</h3>
+
+<p>Confirmation texts reduce no-shows and set professional expectations. A no-show costs you a slot in your schedule and potentially a crew waiting on-site. A confirmation the day before eliminates most of them:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; confirming your [Service] is scheduled for tomorrow, [Day] at [Time]. [Your Name] from [Company] will be there at [Time]. Please ensure access to [relevant access point]. Questions? Reply here or call [Number].&rdquo;</blockquote>
+
+<p>This message does three things: confirms the appointment, sets an expectation for who will arrive, and handles access logistics before you show up. That last point eliminates one of the most common sources of job-day delays.</p>
+
+<h2>During the Job: Day-Of Communication</h2>
+
+<h3>Script 4: Arrival Notification (Send 15 Minutes Before Arrival)</h3>
+
+<p>Most homeowners appreciate knowing exactly when to expect someone. An arrival notification removes the anxiety of waiting in a vague window and immediately signals professionalism:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; [Your Name] from [Company] is on the way. We&rsquo;ll be there in about 15 minutes. If anything has changed on your end, reply here or call [Number].&rdquo;</blockquote>
+
+<p>This takes 30 seconds to send and dramatically improves the customer&rsquo;s perception of your professionalism before they ever see your work. It&rsquo;s also a natural opportunity to confirm any last-minute access or parking details.</p>
+
+<h3>Script 5: Progress Update (For Multi-Day Jobs &mdash; End of Each Day)</h3>
+
+<p>For projects running more than one day, a brief end-of-day update prevents the anxiety that comes from watching a crew leave without knowing what happened and what&rsquo;s next:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; wrapping up for the day. Today we completed [What Was Done]. Tomorrow we&rsquo;ll handle [What&rsquo;s Next]. Expected completion is still [Date/Time]. Questions? Text or call anytime.&rdquo;</blockquote>
+
+<p>Customers who receive regular updates almost never escalate to complaints. The ones who go silent for three days while work is happening are the ones who leave negative reviews about &ldquo;no communication,&rdquo; even when the actual work was done correctly. One message per day costs you 60 seconds and prevents the kind of review that takes months to undo.</p>
+
+<h3>Script 6: Job Completion (Send Immediately After Finishing)</h3>
+
+<p>The completion notification confirms the work is done and sets up the post-job relationship:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; we&rsquo;ve wrapped up your [Service]. Everything looks great. We&rsquo;ll follow up in a couple of days to make sure you&rsquo;re fully satisfied. If you notice anything in the meantime, don&rsquo;t hesitate to reach out. It was a pleasure working with you.&rdquo;</blockquote>
+
+<p>Setting the expectation that you&rsquo;ll follow up in a few days signals that you care about the result, not just the payment. It also makes the 72-hour post-job check-in feel expected rather than intrusive.</p>
+
+<h2>After the Job: Retention, Reviews, and Referrals</h2>
+
+<p>This is where most contractors lose the long game. The job is done, the customer is happy, and the contractor moves on to the next one. No follow-up, no review request, no referral ask, no system to stay in touch. Two years later, that same customer needs service again, searches Google, sees your competitor&rsquo;s ad, and books &mdash; without ever thinking of you.</p>
+
+<h3>Script 7: Post-Job Check-In with Review Request (Send 72 Hours After Completion)</h3>
+
+<p>Seventy-two hours is long enough for the customer to have lived with the result, but short enough that the experience is still fresh. This message serves two purposes: it creates a feedback loop that lets you catch small issues before they become negative reviews, and it opens the door to asking for a review:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; it&rsquo;s been a couple of days since we finished your [Service]. Just checking in to make sure everything looks and works exactly as expected. If anything needs attention, we want to know. And if you&rsquo;re happy with the work, we&rsquo;d really appreciate a quick Google review &mdash; it helps our small business more than you know. Here&rsquo;s the link: [Google Review Link].&rdquo;</blockquote>
+
+<p>Research from BrightLocal shows that 68% of customers will leave a review when asked &mdash; but most are never asked. The key is asking at the right moment. Waiting a week cuts response rates significantly because the experience is no longer fresh.</p>
+
+<h3>Script 8: Referral Request (Send 30 Days After Completion)</h3>
+
+<p>Thirty days gives the customer time to genuinely assess the work, talk about it at home, and think of people in their network who might benefit. At this point, most satisfied customers are willing to refer &mdash; they just haven&rsquo;t been asked:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; it&rsquo;s been about a month since we finished your [Service]. Hope everything&rsquo;s holding up well. If you know anyone in [Area] who could use our help, we&rsquo;d love an introduction. We offer a $[Amount] credit toward your next service for any referral that becomes a job. Just have them mention your name when they call.&rdquo;</blockquote>
+
+<p>Referrals convert at 3 to 5 times the rate of cold leads because the trust is pre-established. A contractor who systematically asks for referrals 30 days after every completed job generates a consistent flow of high-quality, low-cost leads without any advertising spend. If you complete 150 jobs per year and 8% of satisfied customers refer one neighbor at a 60% close rate, that&rsquo;s 7 to 8 additional jobs per year from a single automated message.</p>
+
+<h3>Script 9: 12-Month Re-Engagement (Send Annually)</h3>
+
+<p>This is the message most contractors never send, and it&rsquo;s where significant repeat revenue goes uncaptured. A simple check-in a year after service keeps your company top-of-mind at exactly the moment many homeowners begin thinking about maintenance or seasonal service again:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; it&rsquo;s been about a year since we took care of your [Service]. Just checking in to see how things are holding up. If anything needs attention or you&rsquo;re due for a seasonal checkup, we&rsquo;re easy to reach &mdash; just reply here or call [Number]. Hope everything&rsquo;s been great.&rdquo;</blockquote>
+
+<p>No hard sell. Just a presence. The response rate on 12-month re-engagement messages from past satisfied customers consistently outperforms almost any other outreach type, because the relationship and trust already exist. For more on how to build a systematic re-engagement campaign across your full customer list, see the <a href="/blog/database-reactivation-revenue">database reactivation guide</a>.</p>
+
+<h2>Why Manual Communication Fails as Your Business Grows</h2>
+
+<p>The scripts above are straightforward. The challenge isn&rsquo;t knowing what to say &mdash; it&rsquo;s executing consistently across 10, 20, or 50 active jobs without dropping a step.</p>
+
+<p>When you&rsquo;re running two or three jobs simultaneously, remembering to send the 72-hour post-job check-in for the HVAC install that finished Tuesday, while also sending the 48-hour estimate follow-up for the quote that went out Monday, while also managing an ongoing roof repair and scheduling a new estimate &mdash; it doesn&rsquo;t happen. Something gets dropped. Usually it&rsquo;s the follow-up that felt least urgent in the moment: the review request, the referral ask, the re-engagement message.</p>
+
+<p>This is the specific problem that <a href="/ai-chatbot">automated communication systems</a> solve. When a job is marked complete, the 72-hour check-in fires automatically. When an estimate is sent, the 48-hour follow-up queues immediately. When a job is confirmed, the 24-hour reminder schedules itself. The scripts run on the right customers at the right time, every time, without manual action.</p>
+
+<p>Contractors who implement automated communication sequences report three consistent outcomes: their no-show rate drops significantly, their online review count increases 10 to 20 times faster than before, and their repeat customer rate climbs because past customers are being re-engaged rather than ignored. The <a href="/blog/customer-retention-automation-contractors">customer retention automation guide</a> covers the technical setup in more detail.</p>
+
+<h2>The Revenue Math on Better Communication</h2>
+
+<p>It&rsquo;s easy to treat these scripts as &ldquo;nice to have&rdquo; improvements. The revenue math tells a different story. Consider a roofing contractor completing 150 jobs per year at an average value of $8,000:</p>
+
+<table>
+<thead>
+<tr><th>Communication System</th><th>What It Recovers</th><th>Annual Revenue Impact</th></tr>
+</thead>
+<tbody>
+<tr><td>Instant inquiry response (Script 1)</td><td>Leads lost to slow response</td><td>$40,000&ndash;$80,000</td></tr>
+<tr><td>Estimate follow-up (Script 2)</td><td>Close rate improvement on existing quotes</td><td>$30,000&ndash;$60,000</td></tr>
+<tr><td>Review request automation (Script 7)</td><td>Organic search leads from higher review count</td><td>$20,000&ndash;$40,000</td></tr>
+<tr><td>Referral request (Script 8)</td><td>High-conversion referred leads</td><td>$15,000&ndash;$30,000</td></tr>
+<tr><td>12-month re-engagement (Script 9)</td><td>Repeat jobs from past customers</td><td>$20,000&ndash;$40,000</td></tr>
+</tbody>
+</table>
+
+<p>The wide range reflects differences in business size, trade, and average job value. But even at the low end, most contractors have $80,000 to $150,000 in recoverable annual revenue that doesn&rsquo;t require new advertising &mdash; it just requires consistent communication.</p>
+
+<h2>Start with the Script That Solves Your Biggest Gap</h2>
+
+<p>You don&rsquo;t need to implement all nine scripts at once. Start with the two that have the most immediate impact for your business right now:</p>
+
+<ul>
+<li><strong>If your close rate on estimates is below 35%:</strong> Start with Script 1 (instant inquiry response) and Script 2 (estimate follow-up). These two alone typically add 10 to 20 percentage points to close rate within 30 days.</li>
+<li><strong>If your Google review count is below 30:</strong> Start with Script 7 (post-job check-in with review request). Run it on every completed job for 90 days and watch the review velocity.</li>
+<li><strong>If your repeat customer rate is below 20%:</strong> Start with Scripts 7 and 9 (post-job check-in and 12-month re-engagement). These two reactivate the relationship before it goes cold.</li>
+<li><strong>If you&rsquo;re doing all of this manually and dropping things:</strong> It&rsquo;s time to automate. Talk to us about how <a href="/ai-chatbot">automated communication systems</a> can run all nine scripts without any ongoing manual effort on your part.</li>
+</ul>
+
+<p>Not sure which communication gap is costing you the most? <a href="/free-assessment">Take the free two-minute revenue assessment</a> to see where your biggest leak is, and get a recommended first script to implement based on your trade and call volume.</p>
+
+<p>For a broader look at how communication systems fit into the full revenue recovery picture, the <a href="/blog/ai-revenue-recovery-service-businesses-guide">complete guide to AI revenue recovery for service businesses</a> covers every lever in detail.</p>`,
+    faqs: [
+      {
+        question:
+          "What is the most important communication script for a contractor?",
+        answer:
+          "The initial inquiry response &mdash; Script 1 &mdash; has the highest impact of any communication a contractor sends. Research from the Lead Response Management Study shows that responding within 5 minutes makes you 100 times more likely to reach a prospect than waiting 30 minutes. For most contractors, this single script &mdash; sent automatically within seconds of a missed call or web inquiry &mdash; has the most direct effect on revenue because it determines whether you even get into the conversation with a new lead. Improving your estimate follow-up (Script 2) has the second-highest impact, as most contractors never follow up consistently after sending a quote.",
+      },
+      {
+        question:
+          "How do contractors get more Google reviews without begging customers?",
+        answer:
+          "The key is timing and simplicity. Research from BrightLocal shows 68% of customers will leave a review when asked &mdash; most are simply never asked at the right moment. The post-job check-in (Script 7) sent 72 hours after job completion hits customers while the experience is still fresh and the goodwill is high. Including a direct link to your Google review page removes the friction of customers having to find it themselves. Contractors who automate this request on every completed job typically see 10 to 20 times more reviews per year than those who rely on customers to review unprompted.",
+      },
+      {
+        question: "When should a contractor follow up on an estimate?",
+        answer:
+          "The first follow-up should go out 48 hours after sending the estimate &mdash; enough time for the prospect to have seen it, not so long that they&rsquo;ve mentally moved on. The second follow-up goes out at day seven, and a third at day fourteen. Each message should feel slightly different: the first is a simple check-in, the second adds value (a seasonal tip, a relevant observation), and the third gives the prospect a low-pressure off-ramp while making a final ask. Contractors who implement a three-touch estimate sequence consistently improve their close rate by 15 to 25 percentage points compared to sending one estimate and waiting.",
+      },
+      {
+        question:
+          "How do I maintain professional communication when I&rsquo;m busy on job sites all day?",
+        answer:
+          "The only sustainable answer at scale is automation. Manually managing communication scripts across 10, 20, or 50 active jobs simultaneously is not feasible for an owner-operator who is also running crews and doing site work. AI-powered communication systems connect to your CRM or job management software and fire the right message at the right time based on where each customer is in the process. The scripts are written once and run automatically &mdash; the inquiry response fires when a call is missed, the estimate follow-up fires 48 hours after the quote is sent, the review request fires 72 hours after the job is marked complete. You set it up once and it runs in the background regardless of how busy your job sites are.",
+      },
+      {
+        question:
+          "How often should a contractor reach out to past customers?",
+        answer:
+          "Three touchpoints cover the core retention sequence: 72 hours after job completion (check-in and review request), 30 days after completion (referral ask), and 12 months after completion (annual re-engagement). Beyond that, seasonal service reminders timed to your trade &mdash; fall HVAC tune-ups, spring roof inspections, pre-winter plumbing checks &mdash; can add one to two additional touches per year for applicable customers. The goal is consistent, spaced-out contact that feels useful rather than salesy. Customers who hear from you at meaningful intervals are far more likely to rebook and refer than ones who go two years without any contact.",
+      },
+      {
+        question:
+          "Do communication scripts work for all contractor trades?",
+        answer:
+          "Yes &mdash; the framework applies across all trades, though the specific details in each script change. A roofer&rsquo;s inquiry response mentions storm damage inspection or roof replacement; a plumber&rsquo;s mentions emergency repairs or drain issues; an HVAC company&rsquo;s mentions heating and cooling service. The timing, the structure, and the goal of each script are identical regardless of trade. The 72-hour post-job check-in works the same way for a fence installer as it does for a pressure washing company. Where trades differ is in the seasonal timing of re-engagement messages &mdash; HVAC companies send fall and spring reminders, while snow removal companies send pre-season reactivation in September and October.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
