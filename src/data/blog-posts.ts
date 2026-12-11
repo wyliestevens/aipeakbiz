@@ -16760,6 +16760,188 @@ These are the coldest contacts on your list. They showed interest at some point.
       },
     ],
   },
+  {
+    slug: "how-to-raise-prices-contractors",
+    title: "How to Raise Your Prices as a Contractor Without Losing Customers",
+    excerpt:
+      "Most contractors are charging the same rates they did three years ago. With material and labor costs up 20&ndash;35%, that means shrinking margins on every job. Here&rsquo;s the framework for raising prices the right way &mdash; and keeping your best customers.",
+    metaDescription:
+      "Raising prices doesn&rsquo;t have to cost you customers. Here&rsquo;s how contractors increase rates, communicate the change, and retain their best clients.",
+    date: "2026-12-11",
+    author: "Wylie Stevens",
+    readTime: "10 min read",
+    category: "Revenue Recovery",
+    keywords: [
+      "how to raise prices as a contractor",
+      "contractor price increase",
+      "contractor pricing strategy",
+      "raise prices service business",
+      "contractor pricing mistakes",
+      "inflation contractor pricing",
+    ],
+    heroImage:
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=1200&h=630&fit=crop",
+    heroImageAlt:
+      "Contractor reviewing pricing and business documents &mdash; representing contractor pricing strategy for service businesses",
+    content: `<p>Your prices are probably too low. Not because you&rsquo;re cheap &mdash; because you haven&rsquo;t raised them. And the gap between what you charge today and what you need to charge to maintain healthy margins gets wider every month you let it sit.</p>
+
+<p>Between 2022 and 2025, construction material costs increased an average of 24%. Labor rates went up 15 to 20% in most markets. Insurance premiums climbed. Fuel got expensive. And a lot of contractors are still charging what they charged three years ago because raising prices feels risky.</p>
+
+<p>Here&rsquo;s the reality: keeping your rates flat while costs go up isn&rsquo;t a conservative strategy. It&rsquo;s a slow erosion of your business. Every job you take at the old rate makes the next job harder to do well. This guide walks you through how to raise your prices intelligently, communicate the change to customers in a way that preserves the relationship, and handle the small percentage of customers who push back.</p>
+
+<h2>Why Contractors Keep Their Prices Too Low</h2>
+
+<p>The business case for a price increase is usually obvious once you run the numbers. The reason most contractors avoid it comes down to three things: fear, habit, and not knowing what to say.</p>
+
+<p>The fear part is real. These are customers who have trusted you with their homes, their rental properties, their businesses. Telling them your prices are going up feels like you&rsquo;re asking for more money, which feels uncomfortable &mdash; especially with long-term customers who have been loyal for years.</p>
+
+<p>The habit part is what keeps good intentions from becoming action. If you haven&rsquo;t reviewed your pricing in three years, there&rsquo;s no natural forcing function to do it. The business keeps running. Jobs keep booking. The pain is slow and invisible &mdash; shrinking margins don&rsquo;t announce themselves the way a slow job site or a bad review does.</p>
+
+<p>And the communication problem is simply that most contractors have never learned how to have this conversation. When you don&rsquo;t have a script or a framework, it&rsquo;s easier to put it off until next quarter, which becomes next year, which becomes five years of under-pricing work you&rsquo;re more than qualified to charge more for.</p>
+
+<h2>5 Signs You Need to Raise Your Prices Right Now</h2>
+
+<ul>
+<li><strong>You haven&rsquo;t changed your rates in more than 18 months.</strong> Even modest inflation means your real revenue per job is declining year over year.</li>
+<li><strong>Your net profit margin is below 15%.</strong> Healthy service businesses operate in the 20 to 35% net margin range. Under 15% means you&rsquo;re barely covering your own costs after overhead.</li>
+<li><strong>You&rsquo;re deferring maintenance on equipment.</strong> When you can&rsquo;t afford to keep your tools and trucks in good shape, it&rsquo;s a margin problem disguised as a cash flow problem.</li>
+<li><strong>Your competitors charge more and stay busy.</strong> If a roofer down the road charges 15% more than you do and their calendar is full, that&rsquo;s market data. Your customers aren&rsquo;t choosing you because you&rsquo;re cheap &mdash; they&rsquo;re choosing you for quality and reliability. You should be getting paid for that.</li>
+<li><strong>You can&rsquo;t afford to hire good help.</strong> Labor quality is directly tied to what you can pay. If your margins won&rsquo;t support competitive wages, you can&rsquo;t attract and keep the crew you need to grow.</li>
+</ul>
+
+<p>If two or more of these apply to your business, your prices are already behind. The longer you wait, the larger the gap &mdash; and the larger the increase you&rsquo;ll eventually need to make.</p>
+
+<h2>How to Calculate the Right Price Increase</h2>
+
+<p>Don&rsquo;t guess. Run the actual math before you set your new rates.</p>
+
+<p>Start by auditing your costs for the past 12 months compared to the previous 12. Look at:</p>
+
+<ul>
+<li>Materials (lumber, roofing, copper, refrigerant &mdash; whatever you buy regularly)</li>
+<li>Labor (wages, benefits, workers&rsquo; comp, payroll taxes)</li>
+<li>Fuel and vehicle costs</li>
+<li>Tools, equipment, and maintenance</li>
+<li>Insurance premiums</li>
+<li>Software, office overhead, and administrative costs</li>
+</ul>
+
+<p>Add up the increases across all categories as a percentage of revenue. For most contractors doing this exercise right now, the total cost increase over the past two to three years lands somewhere between 20 and 35%. If you haven&rsquo;t raised prices to match, that entire increase has come directly out of your margin.</p>
+
+<p>Your minimum justified increase is whatever it takes to restore your margins to where they were. Add 5 to 10 percentage points on top of that if you want to target margin improvement rather than just maintenance.</p>
+
+<p>For most contractors doing this for the first time in several years, the right number lands between 10 and 25%. That feels like a lot until you frame it this way: a 15% increase on a $1,000 job is $150. The job takes the same time, the same crew, the same materials. The only thing that changes is that you get paid what it actually costs to do the work right.</p>
+
+<h2>Timing Your Price Increase for Maximum Success</h2>
+
+<p>When you raise prices matters almost as much as how you communicate the change.</p>
+
+<p>The best time to implement a price increase is <strong>60 to 90 days before your busy season</strong>. For roofers, that means early spring. For HVAC contractors, it&rsquo;s before the summer heat wave or the fall cold snap. For landscapers and irrigation companies, it&rsquo;s February or March.</p>
+
+<p>Why pre-season? Because demand works in your favor. When customers know their peak season is coming and they want your services, they&rsquo;re far more likely to absorb a price increase than they are in the off-season, when they can wait and think about it. The urgency of the season makes the increase easier to accept.</p>
+
+<p>The worst time to raise prices is mid-job or on a quote you&rsquo;ve already given. Those situations require a different conversation entirely and usually signal a quoting process that needs fixing separately.</p>
+
+<p>If you can&rsquo;t wait for the pre-season window, the second-best approach is to raise prices on new customers first, then phase in existing customers at the renewal of their annual service cycle or on their next scheduled project.</p>
+
+<h2>How to Communicate a Price Increase Without Damaging Relationships</h2>
+
+<p>The mistake most contractors make when they finally raise prices is communicating it poorly &mdash; or not at all. Sending a new quote at a 20% higher rate with no heads-up feels like a betrayal to a customer who expected continuity. The relationship damage from that surprise is often worse than the price increase itself.</p>
+
+<p>The right approach is proactive, transparent, and brief. Here&rsquo;s the framework:</p>
+
+<ol>
+<li><strong>Give advance notice.</strong> Communicate the increase 30 to 60 days before it takes effect. This shows respect for the customer and gives them time to plan.</li>
+<li><strong>Explain briefly without over-apologizing.</strong> Acknowledge that costs have increased. Keep it factual, not apologetic. You&rsquo;re running a business, not asking for a favor.</li>
+<li><strong>Reaffirm your value.</strong> Remind them what you bring to the table &mdash; reliable service, responsive communication, quality work, and accountability.</li>
+<li><strong>Give them a reason to act now.</strong> Offer to lock in current pricing on any projects they book before the new rates take effect. This turns the notice into a sales opportunity.</li>
+</ol>
+
+<p>This framework works whether you&rsquo;re calling a long-term commercial account or texting a residential customer you&rsquo;ve served for five years.</p>
+
+<h2>Scripts That Actually Work</h2>
+
+<p>Here&rsquo;s a template for a text message to existing customers:</p>
+
+<blockquote>&ldquo;Hi [Name] &mdash; this is [Your Name] from [Company]. I wanted to give you a heads-up before you hear it somewhere else: we&rsquo;re adjusting our service rates starting [Date] to reflect increases in material and labor costs over the past couple of years. For most work, that means an increase of around [X]%. You&rsquo;re one of our most valued customers and I wanted you to hear it from me personally. If you have any upcoming projects you&rsquo;ve been thinking about, now&rsquo;s a great time to lock in the current rate. Thanks for your continued support.&rdquo;</blockquote>
+
+<p>Notice what this message does right: it&rsquo;s personal, it&rsquo;s brief, it acknowledges the relationship, and it creates a reason to act without manufacturing a fake deadline. It&rsquo;s also not apologetic &mdash; it&rsquo;s matter-of-fact.</p>
+
+<p>For long-term accounts or high-value commercial customers, make it a phone call rather than a text. The script is the same &mdash; the medium signals the importance of the relationship.</p>
+
+<p>When customers push back, here&rsquo;s how to handle the most common responses:</p>
+
+<p><strong>Customer says:</strong> &ldquo;I might shop around.&rdquo;<br/>
+<strong>You say:</strong> &ldquo;That&rsquo;s completely fair. What I&rsquo;d ask you to compare is the full picture &mdash; not just price, but response time, warranty, and what happens if something goes wrong. We&rsquo;ve been your contractor for [X] years and we&rsquo;ve always shown up. That&rsquo;s worth something.&rdquo;</p>
+
+<p><strong>Customer says:</strong> &ldquo;Can you hold the old rate for me?&rdquo;<br/>
+<strong>You say:</strong> &ldquo;If you book a project before [date], I can honor the current pricing on that job. After that, the new rates apply &mdash; but I&rsquo;d love to get you locked in before then.&rdquo;</p>
+
+<p><strong>Customer says:</strong> &ldquo;That&rsquo;s a big jump.&rdquo;<br/>
+<strong>You say:</strong> &ldquo;I hear you. We held our rates longer than we should have &mdash; material and labor costs went up significantly in 2024 and 2025 and we absorbed most of it ourselves. This is us catching up, not jumping ahead. And we&rsquo;re still competitive for the quality of work we deliver.&rdquo;</p>
+
+<p>What you&rsquo;re not doing in any of these responses: apologizing. Standing behind your pricing with confidence isn&rsquo;t arrogance. It&rsquo;s how every professional handles this conversation.</p>
+
+<h2>Reaching Your Entire Customer Base at Scale</h2>
+
+<p>Here&rsquo;s the practical problem most established contractors face: you might have 300, 500, or 1,000 past customers in your database. Calling or personally texting each one isn&rsquo;t realistic in a single week.</p>
+
+<p>This is exactly the scenario where AI-powered customer communication tools earn their return. With a system like <a href="/database-reactivation">database reactivation</a>, you can send personalized text messages to every customer segment &mdash; with their name, their last job type, and a message tailored to their history with your business &mdash; at scale, automatically. The message feels personal because it uses real data. The delivery is automated so you&rsquo;re not spending three days at your desk texting one customer at a time.</p>
+
+<p>You can also segment your list before you launch the campaign. Send commercial accounts one message. Send residential customers who called in the last 12 months a different message. Send customers you haven&rsquo;t heard from in two or more years a reactivation message that acknowledges the gap. Each segment gets language that fits their situation.</p>
+
+<p>The goal isn&rsquo;t automation for its own sake. It&rsquo;s maintaining the personal quality of the relationship at the scale your business actually requires. Many contractors find that their price increase communication campaign also books jobs from past customers who were already thinking about calling &mdash; the message was simply the prompt they needed.</p>
+
+<h2>What Not Raising Prices Actually Costs You</h2>
+
+<p>It&rsquo;s worth being direct about what happens when you don&rsquo;t raise prices for a few years running.</p>
+
+<p>The first thing that goes is margin. You start taking jobs you should turn down because you need the volume to cover fixed costs. You start cutting corners on the things you used to do right &mdash; not from laziness, but because the numbers don&rsquo;t leave room for the extra hour that isn&rsquo;t in the quote.</p>
+
+<p>The second thing that goes is crew quality. You can&rsquo;t afford to pay what it takes to keep your best people. You start losing experienced crew members to competitors who pay better, then spend time and money training replacements who aren&rsquo;t as productive.</p>
+
+<p>The third thing that goes is you. Owner-operators who have been undercharging for years eventually burn out. They&rsquo;re working harder every year for the same or less money. The business that was supposed to give them freedom starts feeling like a trap.</p>
+
+<p>Raising your prices isn&rsquo;t just a financial decision. It&rsquo;s how you protect the quality of your work, the stability of your team, and your own ability to keep showing up and doing this well for years to come.</p>
+
+<p>If you have a customer list you want to reach with a personalized price increase message &mdash; or if you want to combine the communication with a broader reactivation campaign that also books new jobs &mdash; <a href="/free-assessment">take the free two-minute revenue assessment</a> to see where the biggest opportunity is in your business right now.</p>
+
+<p>For a broader look at the revenue systems contractors use to grow without depending entirely on new leads, the <a href="/blog/ai-revenue-recovery-service-businesses-guide">complete AI revenue recovery guide</a> covers all five major levers, including how price strategy fits into the bigger picture of building a sustainable service business.</p>`,
+    faqs: [
+      {
+        question: "How much should I raise my prices as a contractor?",
+        answer:
+          "Start by auditing how much your costs have increased over the past 12 to 24 months &mdash; materials, labor, fuel, insurance, and overhead. For most contractors doing this exercise right now, total cost increases land between 20 and 35% over the past three years. Your minimum justified increase is whatever restores your margins to where they were. For a business that hasn&rsquo;t raised prices in two or more years, the right number is typically 10 to 25%. If that feels large, remember that a 15% increase on a $1,000 job is $150. The job takes the same time and crew. You&rsquo;re simply getting paid what it actually costs to do the work correctly.",
+      },
+      {
+        question:
+          "When is the best time of year to implement a contractor price increase?",
+        answer:
+          "The best window is 60 to 90 days before your busy season. For roofers, that&rsquo;s early spring. For HVAC contractors, it&rsquo;s before the summer heat or fall cold snap. For landscapers, it&rsquo;s February or March. Pre-season timing works because demand is on your side &mdash; customers who want your services before peak season are more likely to absorb a price increase than customers in the off-season, who can afford to wait and comparison shop. If you can&rsquo;t wait for the pre-season window, raise rates for new customers first, then phase in existing customers at their next service cycle or project booking.",
+      },
+      {
+        question: "What if I lose customers when I raise my prices?",
+        answer:
+          "Some customers will leave &mdash; and that&rsquo;s not necessarily bad. The customers who leave over a 15 to 20% price increase are almost always the most price-sensitive ones, which often means they&rsquo;re also the most difficult to serve profitably. The customers who stay are your loyal, relationship-based clients who chose you for quality and reliability, not rate. In practice, most contractors who raise prices lose fewer customers than they expect. The ones who communicate the increase proactively and personally &mdash; with a phone call or personal text rather than a form letter &mdash; lose the fewest. The revenue per job increases enough to offset even a modest loss in volume, and you end up working less for the same or more income.",
+      },
+      {
+        question: "Should I raise prices for all customers at the same time?",
+        answer:
+          "It depends on your business structure. For residential service businesses, announcing a single effective date and communicating it to your full customer list at once is typically simpler and more professional. For businesses with annual service contracts or commercial accounts, phasing the increase in at each customer&rsquo;s renewal date is often smoother because the conversation happens in context of a contract review rather than as a standalone change. If you have a few extremely high-value or long-term accounts, consider calling them first before the general announcement goes out &mdash; they should hear it from you personally, not through a mass message.",
+      },
+      {
+        question:
+          "How do I tell a long-term customer about a price increase without damaging the relationship?",
+        answer:
+          "The key is proactive, personal communication. Give 30 to 60 days&rsquo; notice before the new rates take effect. Keep the explanation brief and factual &mdash; material and labor costs have increased significantly in the past two to three years, and the new pricing reflects that reality. Reaffirm the relationship by acknowledging their loyalty specifically. Offer to lock in the current rate on any projects they book before the effective date. For customers you&rsquo;ve worked with for five or more years, a phone call is better than a text. The goal is to make them feel like a valued partner receiving advance notice &mdash; not a customer receiving a corporate price hike letter.",
+      },
+      {
+        question: "How can AI help contractors communicate a price increase?",
+        answer:
+          "Most established contractors have hundreds or thousands of past customers in their database. Reaching all of them personally with a price increase notice isn&rsquo;t feasible manually. AI-powered customer communication systems can send personalized messages at scale &mdash; each one addressed by name, referencing the customer&rsquo;s specific trade history, and segmented by relationship type (residential vs. commercial, recent vs. dormant). The <a href='/database-reactivation'>database reactivation</a> tool does exactly this: it personalizes outreach across your entire customer list and routes responses that need personal follow-up to your attention. Many contractors find that their price increase announcement campaign also generates new job bookings from customers who were already thinking about calling.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
