@@ -20,6 +20,202 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "handle-price-shoppers-contractors",
+    title:
+      "How to Handle Price Shoppers: A Contractor&rsquo;s Guide to Qualifying Leads Without Losing Good Jobs",
+    excerpt:
+      "&ldquo;How much for a new roof?&rdquo; is the most common first question a contractor hears &mdash; and the one that wastes the most time. Here&rsquo;s how to tell a real buyer from a tire-kicker in two minutes, without turning anyone away.",
+    metaDescription:
+      "Tired of price shoppers wasting your estimates? Learn how contractors qualify leads in minutes, answer the price question, and book more jobs at fair margins.",
+    date: "2026-12-18",
+    author: "Wylie Stevens",
+    readTime: "10 min read",
+    category: "Sales & Follow-Up",
+    keywords: [
+      "how to handle price shoppers contractors",
+      "qualify leads contractors",
+      "contractor lead qualification",
+      "what to say when customer asks price",
+      "contractor estimate close rate",
+      "stop wasting time on estimates",
+    ],
+    heroImage:
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=630&fit=crop",
+    heroImageAlt:
+      "Contractor reviewing an estimate and calculator at a desk while qualifying a new customer lead",
+    content: `<p>The phone rings. A homeowner says, &ldquo;Hi, what do you charge to replace a water heater?&rdquo; You&rsquo;re on a ladder, or in a truck, or finally eating lunch. You give a ballpark. They say thanks and hang up. You never hear from them again.</p>
+
+<p>Multiply that by a few calls a week and you&rsquo;ve got a real problem &mdash; not because price shoppers are bad people, but because your time is the one thing you can&rsquo;t get back. Every hour spent driving to an estimate that was never going to close is an hour you didn&rsquo;t spend on a job that would.</p>
+
+<p>The fix isn&rsquo;t getting defensive about price or refusing to quote over the phone. The fix is qualifying leads quickly, answering the price question the right way, and making sure the people who <em>are</em> serious get a fast response. This guide walks through how to do all three.</p>
+
+<h2>Most &ldquo;Price Shoppers&rdquo; Aren&rsquo;t Really Price Shoppers</h2>
+
+<p>Here&rsquo;s the first thing to understand: when a customer opens with price, it usually isn&rsquo;t because price is the only thing they care about. It&rsquo;s because price is the only thing they know how to ask about. They don&rsquo;t know your license status, your warranty, or how you compare to the next company. So they start with the one question that feels safe.</p>
+
+<p>Customers who open with price tend to fall into four groups:</p>
+
+<ul>
+<li><strong>Budgeters</strong> &mdash; They have a real project and a real number in mind. They need to know if you&rsquo;re in the ballpark. These are often good customers.</li>
+<li><strong>Researchers</strong> &mdash; They&rsquo;re early in the process, maybe 3 to 6 months from buying. Not ready today, but they may be your customer later.</li>
+<li><strong>Comparison collectors</strong> &mdash; They&rsquo;re getting three or four quotes and plan to pick the lowest. These are the hardest to win at a fair margin.</li>
+<li><strong>Emergency buyers</strong> &mdash; Something broke. They&rsquo;ll ask price, but what they really want is someone who shows up. Speed beats price almost every time.</li>
+</ul>
+
+<p>Your job on that first call isn&rsquo;t to figure out which group is &ldquo;good&rdquo; and which is &ldquo;bad.&rdquo; It&rsquo;s to ask a few questions that sort them quickly, so you spend your best effort where it pays off.</p>
+
+<h2>What Price Shoppers Actually Cost You</h2>
+
+<p>Let&rsquo;s put numbers on it. Say you run 20 estimates a month. If 8 of those are people who were never going to buy from you &mdash; tire-kickers, comparison collectors who only want the cheapest bid &mdash; and each estimate costs you 2 hours including drive time, that&rsquo;s 16 hours a month. At even $75 an hour of your time, that&rsquo;s $1,200 a month, or $14,400 a year, spent on estimates that produce nothing.</p>
+
+<p>And that&rsquo;s the cheap part. The expensive part is the opportunity cost. Those 16 hours are 16 hours you weren&rsquo;t following up on warm leads, finishing jobs, or answering the phone for the next customer. Research from Lead Response Management has long shown that 78% of customers buy from the first company that responds. If you&rsquo;re busy chasing low-quality estimates, you&rsquo;re slower to respond to the good ones &mdash; and that&rsquo;s where the real money leaks out. (See our breakdown of <a href="/blog/cost-of-missed-calls-contractors">what missed calls actually cost contractors</a>.)</p>
+
+<h2>The 5 Questions That Qualify a Lead in Two Minutes</h2>
+
+<p>You don&rsquo;t need a script that sounds like an interrogation. You need five simple questions, asked in a friendly way. Together they tell you almost everything you need to know.</p>
+
+<ol>
+<li><strong>&ldquo;What&rsquo;s going on at the property?&rdquo;</strong> Gets them talking about the actual problem. You learn the scope, the urgency, and whether it&rsquo;s a repair or a full replacement.</li>
+<li><strong>&ldquo;Is this something that&rsquo;s urgent, or are you planning ahead?&rdquo;</strong> Separates emergency buyers from researchers. Emergency buyers get priority scheduling.</li>
+<li><strong>&ldquo;Are you the homeowner?&rdquo;</strong> Quick and important. Renters and property managers have different approval paths. You want to talk to whoever signs the check.</li>
+<li><strong>&ldquo;Have you gotten any other quotes yet?&rdquo;</strong> Not to pressure them &mdash; to understand where they are. If they have three quotes already, you know what you&rsquo;re up against.</li>
+<li><strong>&ldquo;When would you like the work done?&rdquo;</strong> Timeline is the best predictor of buying intent. &ldquo;This week&rdquo; is a very different lead than &ldquo;sometime this year.&rdquo;</li>
+</ol>
+
+<p>Notice what&rsquo;s missing: nothing about budget. Asking &ldquo;what&rsquo;s your budget?&rdquo; on a first call makes people defensive. Timeline, ownership, and urgency tell you far more.</p>
+
+<h2>How to Answer &ldquo;How Much Do You Charge?&rdquo;</h2>
+
+<p>Refusing to give any price on the phone costs you leads. Customers read it as evasive. But blurting out a single number before you understand the job backfires too &mdash; you either scare them off or lock yourself into a price that&rsquo;s too low.</p>
+
+<p>The approach that works for most contractors is a <strong>range plus a reason</strong>:</p>
+
+<blockquote>&ldquo;Most water heater replacements in our area run between $1,400 and $2,400 installed. Where you land in that range depends on tank size, whether we need to update the venting, and access to the unit. If I can ask you a couple of quick questions, I can narrow that down for you.&rdquo;</blockquote>
+
+<p>This does three things at once. It gives them real information, so you&rsquo;re not dodging. It signals that your price depends on the specifics, which positions you as a professional rather than a commodity. And it opens the door to the qualifying questions above.</p>
+
+<p>If your range is wide, that&rsquo;s fine &mdash; the goal isn&rsquo;t a perfect quote. The goal is to filter out people who need a $600 answer from people who can afford a $2,000 one, before either of you wastes a trip.</p>
+
+<h3>When the customer pushes for an exact number</h3>
+
+<p>Some people will insist: &ldquo;But what will it cost me?&rdquo; Stay calm and stay honest:</p>
+
+<blockquote>&ldquo;I want to give you a number you can count on, not one I have to change when I get there. The fastest way is for me to take a look &mdash; it&rsquo;s a 20-minute visit and the estimate is free. Can I get you on the schedule for Thursday?&rdquo;</blockquote>
+
+<p>Moving straight to the next step is the key. Customers who are serious will take the appointment. Customers who just wanted a number will usually say they&rsquo;ll think about it &mdash; and you&rsquo;ve lost nothing but two minutes.</p>
+
+<h2>Sell Something Besides Price</h2>
+
+<p>If you only compete on price, you&rsquo;ll always lose to the guy with no insurance and a pickup truck. The good news: most homeowners don&rsquo;t actually want the cheapest option. They want to avoid a bad experience. That gives you plenty to work with.</p>
+
+<p>Before the estimate visit &mdash; ideally in the first text or call &mdash; make sure the customer knows:</p>
+
+<ul>
+<li><strong>You&rsquo;re licensed and insured.</strong> State it plainly. It&rsquo;s a real differentiator against unlicensed operators.</li>
+<li><strong>You have proof.</strong> Mention your Google rating and review count. A 4.8 with 150 reviews does a lot of selling for you. (We cover this in <a href="/blog/google-reviews-impact-contractor-revenue">how Google reviews impact contractor revenue</a>.)</li>
+<li><strong>You warranty your work.</strong> A one- or two-year labor warranty is worth real money to a nervous buyer.</li>
+<li><strong>You show up on time and communicate.</strong> Contractors who simply reply fast and show up when they said they would are rarer than they should be. It&rsquo;s an advantage you can claim for free.</li>
+</ul>
+
+<p>When the customer understands what you offer beyond the number, the number matters less. You&rsquo;re no longer a line item &mdash; you&rsquo;re the safe choice.</p>
+
+<h2>Speed Is the Best Price Shopper Filter</h2>
+
+<p>Here&rsquo;s something most contractors miss: the customers most likely to buy at a fair price are the ones who value getting a fast, professional response. The customers most likely to shop purely on price are the ones who&rsquo;ve been waiting around for call-backs.</p>
+
+<p>Think about how it plays out. A homeowner calls three contractors. Contractor A answers immediately and asks good questions. Contractor B calls back four hours later. Contractor C never calls back. By the time B calls, the customer has already half-committed to A. B ends up competing on price because that&rsquo;s the only lever left.</p>
+
+<p>The research backs this up. A well-known Harvard Business Review study of online lead response found that companies contacting leads within an hour were dramatically more likely to qualify them than companies that waited longer. Being first changes the whole conversation &mdash; it makes you the benchmark everyone else is measured against. For more on this, read our guide to <a href="/blog/speed-to-lead-service-business">speed to lead for service businesses</a>.</p>
+
+<p>If you can&rsquo;t answer every call because you&rsquo;re on a job, a <a href="/missed-call-text-back">missed call text-back system</a> sends an instant reply that says you got the call and will follow up shortly. That alone keeps the customer from moving down the list to the next contractor.</p>
+
+<h2>Let Automation Do the First Round of Qualifying</h2>
+
+<p>Most contractors don&rsquo;t struggle with knowing what to ask. They struggle with being available to ask it. You can&rsquo;t qualify a lead you didn&rsquo;t reach.</p>
+
+<p>This is where simple automation earns its keep. An <a href="/ai-voice-assistant">AI voice assistant</a> can answer the call, ask your five qualifying questions in a natural conversation, give your price range, and book the estimate directly on your calendar &mdash; at 2 p.m. on a job site or 9 p.m. on a Sunday. A <a href="/ai-chatbot">website chatbot</a> can do the same for people who prefer typing.</p>
+
+<p>What you get on your end is a clean summary: name, address, what they need, how urgent it is, whether they&rsquo;re the homeowner, and whether they&rsquo;re comparing quotes. You see at a glance which leads are worth a same-day response and which can wait. Nothing is left to memory, and nothing falls through the cracks.</p>
+
+<p>Used this way, automation isn&rsquo;t replacing your judgment. It&rsquo;s making sure you have the information to use your judgment on the right leads. If you want a fuller look at how these systems work, see our <a href="/blog/ai-revenue-recovery-service-businesses-guide">complete guide to AI revenue recovery for service businesses</a>.</p>
+
+<h2>Don&rsquo;t Throw Away the Ones Who Say &ldquo;Not Yet&rdquo;</h2>
+
+<p>Not every lead that doesn&rsquo;t book today is a loss. The researchers &mdash; the people 3 to 6 months from buying &mdash; are some of your best future customers if you stay in touch. The mistake is treating &ldquo;not today&rdquo; as &ldquo;never.&rdquo;</p>
+
+<p>A simple follow-up sequence keeps you in front of them without being pushy:</p>
+
+<ol>
+<li><strong>Same day:</strong> A short text thanking them for calling and confirming your range.</li>
+<li><strong>Day 3:</strong> A helpful note &mdash; a tip, a seasonal reminder, or an offer to answer questions.</li>
+<li><strong>Day 14:</strong> A check-in asking if the timeline has changed.</li>
+<li><strong>Day 45 and beyond:</strong> An occasional seasonal message to stay top of mind.</li>
+</ol>
+
+<p>You can run this by hand, but most contractors don&rsquo;t keep it up. Automating it means every maybe-later lead gets nurtured on schedule. We lay out the full approach in our <a href="/blog/five-touch-follow-up-system-contractors">5-touch follow-up system</a>, and the same logic applies to old quotes sitting in your files. A <a href="/database-reactivation">database reactivation campaign</a> can bring back customers who asked for a price a year ago and never heard from you again.</p>
+
+<h2>Know When to Walk Away</h2>
+
+<p>Some leads really aren&rsquo;t worth chasing. After you&rsquo;ve asked your questions, these are common signs:</p>
+
+<ul>
+<li>They want a firm price with no site visit on a job that clearly needs one.</li>
+<li>They have five other quotes and say they&rsquo;ll go with the lowest.</li>
+<li>They push you to match a number that&rsquo;s below your cost.</li>
+<li>They won&rsquo;t commit to any timeline at all.</li>
+</ul>
+
+<p>It&rsquo;s perfectly fine to respond politely and move on:</p>
+
+<blockquote>&ldquo;I appreciate you thinking of us. Based on what you&rsquo;re describing, I don&rsquo;t think we&rsquo;d be the lowest price, but if quality and a solid warranty matter to you, I&rsquo;d be glad to take a look. Otherwise, I wish you the best with the project.&rdquo;</blockquote>
+
+<p>That response protects your reputation, keeps the door open, and frees you to spend your time where it counts. Saying no to the wrong job is how you have room to say yes to the right one. If you&rsquo;re also thinking about whether your pricing leaves enough margin, read our guide on <a href="/blog/how-to-raise-prices-contractors">how to raise prices without losing customers</a>.</p>
+
+<h2>A Simple Plan You Can Start This Week</h2>
+
+<ol>
+<li><strong>Write down your price ranges</strong> for your five most common jobs, with a one-sentence reason for the spread.</li>
+<li><strong>Memorize the five qualifying questions</strong> and use them on every inbound call for two weeks.</li>
+<li><strong>Track the outcome.</strong> Note which leads booked, which didn&rsquo;t, and why. Patterns show up quickly.</li>
+<li><strong>Fix your response time.</strong> If you can&rsquo;t answer live, set up instant text-back or an AI front desk so no one waits.</li>
+<li><strong>Follow up on the maybes.</strong> Set up a sequence so no warm lead disappears.</li>
+</ol>
+
+<p>Do those five things and you&rsquo;ll spend less time on estimates, close a higher percentage of the ones you run, and stop dreading the &ldquo;how much?&rdquo; call. If you want help setting up the systems that handle the first response and qualifying for you, <a href="/free-assessment">get a free assessment</a> and we&rsquo;ll show you exactly where your leads are slipping through. You can also see how our <a href="/pricing">pricing</a> works for small contractors.</p>`,
+    faqs: [
+      {
+        question: "Should contractors give prices over the phone?",
+        answer:
+          "Yes, but as a range with a reason rather than a single number. A range like &ldquo;most installs run $1,400 to $2,400 depending on size and access&rdquo; gives the customer real information and filters out people whose budget doesn&rsquo;t fit, while still leaving room to adjust after you see the job. Refusing to give any price often costs you leads because customers read it as evasive. Quoting one firm number sight unseen risks underpricing the job or scaring the customer away.",
+      },
+      {
+        question: "How do I tell a real buyer from a price shopper?",
+        answer:
+          "Ask about timeline, urgency, and ownership rather than budget. A homeowner who wants the work done this week and is ready to schedule a visit is a serious buyer. Someone with no timeline, five other quotes, and a demand for a firm number without a visit is much more likely to be shopping purely on price. Five simple questions &mdash; what&rsquo;s the issue, how urgent, are you the homeowner, other quotes yet, and when do you want it done &mdash; sort most leads in about two minutes.",
+      },
+      {
+        question: "Is it okay to turn down a lead who only wants the lowest price?",
+        answer:
+          "Absolutely. Chasing estimates you&rsquo;re unlikely to win costs real time and drive costs, and it slows your response to better leads. A polite, professional reply that explains you may not be the lowest price but offers to look at the job if quality and warranty matter keeps your reputation intact and leaves the door open. Turning down the wrong job gives you room for the right one.",
+      },
+      {
+        question: "How fast should I respond to a new lead?",
+        answer:
+          "As fast as you can, ideally within five minutes. Research from Lead Response Management shows 78% of customers buy from the first company that responds, and a Harvard Business Review study found that firms contacting leads within an hour were far more likely to qualify them than slower firms. If you can&rsquo;t answer live, an automatic text-back or AI voice assistant can respond instantly and keep the lead from moving to a competitor while you finish your job.",
+      },
+      {
+        question: "Can AI qualify leads for my contracting business?",
+        answer:
+          "Yes. An AI voice assistant or website chatbot can ask your qualifying questions in a natural conversation, share your price range, and book estimates directly onto your calendar, 24 hours a day. You receive a summary of each lead &mdash; what they need, how urgent it is, and whether they&rsquo;re comparing quotes &mdash; so you can focus your time on the leads most likely to buy. It handles the first conversation; you handle the job and the relationship.",
+      },
+      {
+        question: "What should I do with leads who aren&rsquo;t ready to buy yet?",
+        answer:
+          "Keep them in a light follow-up sequence rather than dropping them. A short thank-you text the same day, a helpful note a few days later, a check-in around two weeks, and occasional seasonal messages afterward keep you top of mind without being pushy. Many &ldquo;not yet&rdquo; leads become customers within 3 to 6 months, and automating the sequence means none of them fall through the cracks.",
+      },
+    ],
+  },
+  {
     slug: "cost-of-missed-calls-contractors",
     title: "The Real Cost of Missed Calls for Contractors",
     excerpt:
