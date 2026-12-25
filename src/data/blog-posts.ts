@@ -17927,6 +17927,247 @@ These are the coldest contacts on your list. They showed interest at some point.
       },
     ],
   },
+  {
+    slug: "track-lead-sources-contractors",
+    title:
+      "How to Track Where Your Leads Come From (So You Stop Wasting Marketing Money)",
+    excerpt:
+      "Most contractors can't say which marketing dollars actually produce booked jobs. Here's a simple, five-step system to track every call and lead source and put your budget where it pays.",
+    metaDescription:
+      "Learn how contractors can track lead sources with call tracking numbers, a simple lead log, and a monthly review to cut wasted ad spend and book more jobs.",
+    date: "2026-12-25",
+    author: "Wylie Stevens",
+    readTime: "10 min read",
+    category: "AI Implementation & ROI",
+    keywords: [
+      "track lead sources contractors",
+      "contractor call tracking",
+      "contractor marketing ROI",
+      "which marketing works for contractors",
+      "lead tracking for home service businesses",
+      "cost per lead contractors",
+    ],
+    heroImage:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=630&fit=crop",
+    heroImageAlt:
+      "Laptop showing marketing analytics charts on a desk &mdash; representing tracking contractor lead sources",
+    content: `<p>Ask most contractors where their best jobs come from and you&rsquo;ll get a confident answer. &ldquo;Referrals.&rdquo; &ldquo;Google.&rdquo; &ldquo;The truck wrap.&rdquo; Then ask what they spent last year on each source and how many booked jobs each one produced, and the confidence fades. Most owners are running on gut feel, and gut feel is expensive when you&rsquo;re spending $2,000 a month on marketing.</p>
+
+<p>This post walks through a simple way to track where your calls and leads come from, without spreadsheets full of formulas or a marketing degree. You&rsquo;ll know which dollars are working, which are wasted, and where to put the next $500.</p>
+
+<h2>Why &ldquo;I Think It&rsquo;s Working&rdquo; Costs You Money</h2>
+
+<p>Marketing for a service business tends to fail quietly. A directory listing renews every month. A mailer goes out every quarter. A pay-per-click campaign keeps spending. Nobody complains, so nobody checks.</p>
+
+<p>Here is what that looks like in real numbers. Say you spend $1,800 a month across four sources:</p>
+
+<ul>
+<li>Google Ads: $900</li>
+<li>A lead-sharing directory: $450</li>
+<li>Facebook boosts: $250</li>
+<li>Yard signs, truck magnets, and flyers: $200</li>
+</ul>
+
+<p>If you can&rsquo;t say which of those produced booked jobs, you might be paying $450 a month for leads you also pay to chase and that never close. That&rsquo;s $5,400 a year. Fixing that one line item could pay for a new set of tools.</p>
+
+<p>Tracking is not about being a data person. It&rsquo;s about having the information to stop spending on what doesn&rsquo;t work and spend more on what does.</p>
+
+<h2>The Four Numbers That Matter</h2>
+
+<p>You don&rsquo;t need dozens of metrics. For each lead source, you want four numbers:</p>
+
+<ol>
+<li><strong>Leads:</strong> How many calls, forms, or messages came in.</li>
+<li><strong>Booked estimates:</strong> How many of those became a scheduled visit or quote.</li>
+<li><strong>Closed jobs:</strong> How many turned into paid work.</li>
+<li><strong>Revenue:</strong> What those jobs were worth.</li>
+</ol>
+
+<p>From those, you can work out cost per lead, cost per booked job, and return on spend. The one that matters most is cost per closed job. A source that sends 40 leads at $25 each ($1,000) and closes two jobs costs $500 per job. A source that sends 8 leads at $80 each ($640) and closes four jobs costs $160 per job. The &ldquo;cheap&rdquo; one is the expensive one.</p>
+
+<h2>Step 1: Give Every Source Its Own Phone Number</h2>
+
+<p>For service businesses, the phone is still where most of the money comes from. Industry call-tracking research has repeatedly found that calls convert to customers at far higher rates than web forms, which is why contractors who ignore call data are missing most of the picture.</p>
+
+<p>The simplest fix is call tracking numbers. You buy a separate local number for each source:</p>
+
+<ul>
+<li>One number on your website</li>
+<li>One on your Google Business Profile</li>
+<li>One on your truck wraps and yard signs</li>
+<li>One on each directory or ad campaign</li>
+</ul>
+
+<p>All of them forward to your main phone. Customers never notice. But now, when a call comes in, you know which source it came from. Most tracking numbers cost a few dollars a month each.</p>
+
+<p>One caution: your Google Business Profile should keep your main number as the primary number, with the tracking number added as an additional one. Google wants consistent business information, and you don&rsquo;t want to confuse customers or search listings. Our <a href="/blog/google-business-profile-contractors-guide">Google Business Profile guide for contractors</a> covers how to set that up correctly.</p>
+
+<h2>Step 2: Ask Every Caller One Question</h2>
+
+<p>Tracking numbers are great, but they miss two big sources: referrals and repeat customers. Someone who got your name from a neighbor and then Googled you might call the website number and look like a search lead.</p>
+
+<p>So add a human check. Whoever answers the phone, you, your spouse, or an AI assistant, asks one question near the end of the call: <em>&ldquo;Just so I know how to say thanks, how did you hear about us?&rdquo;</em></p>
+
+<p>Keep the answers to a short list so they&rsquo;re easy to count:</p>
+
+<ul>
+<li>Google search or Maps</li>
+<li>Referral from a friend, neighbor, or past customer</li>
+<li>Facebook or social media</li>
+<li>Saw a truck or sign</li>
+<li>Directory or ad (name it)</li>
+<li>Past customer</li>
+<li>Other</li>
+</ul>
+
+<p>Write it down every time. This takes about ten seconds and it&rsquo;s the single most valuable habit in this post. An <a href="/ai-voice-assistant">AI voice assistant</a> can ask this question on every call and log the answer automatically, so the data doesn&rsquo;t depend on you remembering while you&rsquo;re on a ladder.</p>
+
+<h2>Step 3: Track Text and Missed-Call Leads Too</h2>
+
+<p>A big blind spot is the lead you never talk to. A customer calls while you&rsquo;re on a job, hits voicemail, and hangs up. If your tracking only counts answered calls, that lead vanishes from your numbers, and you wrongly conclude that source is weak.</p>
+
+<p>Count every call, answered or not. If you use <a href="/missed-call-text-back">missed call text-back</a>, each missed call triggers a text and gets logged with the source number, so you can see how many leads each channel produced even when you couldn&rsquo;t pick up. Many owners are surprised to find that a source they wrote off was actually sending plenty of calls that simply went unanswered.</p>
+
+<p>That matters because of speed. A widely cited Lead Response Management study found that about 78% of customers buy from the first company to respond. If your best source sends leads at 2 p.m. while you&rsquo;re in an attic, and nobody answers, the source isn&rsquo;t the problem. Your response is.</p>
+
+<h2>Step 4: Keep One Simple Lead Log</h2>
+
+<p>You can run this in a spreadsheet, a notebook, or a basic CRM. What matters is that every lead gets one line. Here is a layout that works:</p>
+
+<table>
+<thead>
+<tr><th>Date</th><th>Name</th><th>Source</th><th>Job type</th><th>Estimate booked?</th><th>Quote $</th><th>Won?</th><th>Job $</th></tr>
+</thead>
+<tbody>
+<tr><td>Mar 3</td><td>R. Martinez</td><td>Google Ads</td><td>Water heater</td><td>Yes</td><td>$2,400</td><td>Yes</td><td>$2,400</td></tr>
+<tr><td>Mar 4</td><td>L. Chen</td><td>Referral</td><td>Roof repair</td><td>Yes</td><td>$1,100</td><td>Yes</td><td>$1,100</td></tr>
+<tr><td>Mar 5</td><td>D. Parker</td><td>Directory</td><td>Drain clean</td><td>No</td><td>&mdash;</td><td>No</td><td>&mdash;</td></tr>
+</tbody>
+</table>
+
+<p>If you already use a CRM, add a required &ldquo;source&rdquo; field and make it a dropdown, not free text. Free text turns into &ldquo;Google,&rdquo; &ldquo;google ads,&rdquo; &ldquo;GOOGLE,&rdquo; and &ldquo;web,&rdquo; and then you can&rsquo;t count anything. Our <a href="/blog/crm-for-contractors-guide">CRM guide for contractors</a> explains what to look for if you&rsquo;re still deciding.</p>
+
+<h2>Step 5: Do a 20-Minute Review Once a Month</h2>
+
+<p>Set a recurring reminder for the first Monday of the month. Pull the last 30 days and fill in a small table:</p>
+
+<table>
+<thead>
+<tr><th>Source</th><th>Spend</th><th>Leads</th><th>Booked</th><th>Won</th><th>Revenue</th><th>Cost per won job</th></tr>
+</thead>
+<tbody>
+<tr><td>Google Ads</td><td>$900</td><td>22</td><td>14</td><td>6</td><td>$11,400</td><td>$150</td></tr>
+<tr><td>Directory</td><td>$450</td><td>18</td><td>5</td><td>1</td><td>$900</td><td>$450</td></tr>
+<tr><td>Facebook</td><td>$250</td><td>9</td><td>3</td><td>1</td><td>$1,800</td><td>$250</td></tr>
+<tr><td>Referrals</td><td>$0</td><td>12</td><td>10</td><td>7</td><td>$9,600</td><td>$0</td></tr>
+</tbody>
+</table>
+
+<p>This is example data, but the pattern is common. Referrals close at the highest rate and cost nothing. Paid sources vary wildly. In this example, the directory is the one to cut or renegotiate, and the money should move to what&rsquo;s working.</p>
+
+<h3>Questions to ask at the review</h3>
+
+<ul>
+<li>Which source has the lowest cost per won job?</li>
+<li>Which source has plenty of leads but a poor close rate? (That&rsquo;s often a response-time or estimate problem, not a lead problem.)</li>
+<li>Which source has few leads but great jobs? (It may deserve more budget.)</li>
+<li>How many leads went unanswered or never got a follow-up?</li>
+</ul>
+
+<h2>Don&rsquo;t Judge a Source Only on First-Touch Results</h2>
+
+<p>Home service buyers rarely decide off a single touch. A homeowner might see your truck, search your name, read your reviews, and then call. If you credit only the last step, you&rsquo;ll undervalue the truck and the reviews.</p>
+
+<p>You don&rsquo;t need complicated attribution software to deal with this. Just add a second question to your lead log: <em>&ldquo;Was there anything else that helped you decide?&rdquo;</em> You&rsquo;ll start to see patterns. Many customers say some version of &ldquo;I saw your reviews&rdquo; or &ldquo;my neighbor used you.&rdquo; That&rsquo;s a strong argument for investing in <a href="/blog/automated-review-request-system-guide">an automated review request system</a>, since reviews quietly support every other channel.</p>
+
+<h2>Common Mistakes That Wreck Your Data</h2>
+
+<h3>1. Only tracking what&rsquo;s paid</h3>
+<p>Referrals, repeat customers, and word of mouth are usually your best-closing leads. If you leave them out, you&rsquo;ll undervalue them and may underinvest in things like referral thank-yous and follow-up with past customers.</p>
+
+<h3>2. Counting leads instead of jobs</h3>
+<p>A source that floods you with price shoppers looks great on a lead count and terrible on a revenue count. Always carry the numbers through to closed jobs.</p>
+
+<h3>3. Giving up too early</h3>
+<p>Some channels, like local SEO and reviews, take months to build. Give a new source at least 60 to 90 days of data before you decide, unless the numbers are clearly terrible.</p>
+
+<h3>4. Letting leads slip before they&rsquo;re logged</h3>
+<p>If a call goes to voicemail and nobody writes it down, it never enters your data. That&rsquo;s why automated capture matters. Whether it&rsquo;s text-back, an <a href="/ai-chatbot">AI chatbot on your website</a>, or an answering assistant, the goal is that every inquiry creates a record automatically.</p>
+
+<h3>5. Never closing the loop on quotes</h3>
+<p>Booked estimates that never get a yes or no leave a hole in your numbers. Mark every quote as won or lost, and follow up on the open ones. Our post on <a href="/blog/contractor-estimate-follow-up-system">estimate follow-up systems</a> shows how to do that without chasing people manually.</p>
+
+<h2>What to Do With What You Learn</h2>
+
+<p>Once you have two or three months of data, the decisions get easier:</p>
+
+<ul>
+<li><strong>Cut or renegotiate</strong> any source whose cost per won job is more than about 15% to 20% of the average job value, unless it has strong repeat-business potential.</li>
+<li><strong>Double down</strong> on sources with a low cost per won job, but increase spend gradually and watch whether quality holds.</li>
+<li><strong>Fix the leak</strong> if a source sends plenty of leads that don&rsquo;t book. Check your response time, your scripts, and your estimate follow-up before blaming the source.</li>
+<li><strong>Protect your referral engine.</strong> If referrals are your top source, a simple thank-you and request system can grow it without any ad spend.</li>
+</ul>
+
+<p>Those percentages are rules of thumb, not laws. A $9,000 roof can support a much higher acquisition cost than a $180 drain cleaning. Use your own margins.</p>
+
+<h2>Where Automation Helps (and Where It Doesn&rsquo;t)</h2>
+
+<p>You can do everything above by hand. Plenty of good contractors do. But the weak point is always consistency: a busy week means the log doesn&rsquo;t get filled out, and the data goes patchy.</p>
+
+<p>Automation fills that gap. A system that answers or texts back every inquiry, asks how the person found you, tags the source, and drops the lead into your follow-up sequence takes the data entry off your plate. It also fixes the bigger revenue problem at the same time, since the leads you were losing to voicemail now get a response in seconds.</p>
+
+<p>It won&rsquo;t replace judgment. You still decide where to spend. But you&rsquo;ll be deciding from real numbers instead of hunches.</p>
+
+<h2>Your One-Week Setup Plan</h2>
+
+<ol>
+<li><strong>Day 1:</strong> List every place you spend marketing money and what each costs per month.</li>
+<li><strong>Day 2:</strong> Set up tracking numbers for your top three paid sources.</li>
+<li><strong>Day 3:</strong> Create the lead log, with a source dropdown, and start using it.</li>
+<li><strong>Day 4:</strong> Add the &ldquo;how did you hear about us?&rdquo; question to your phone routine or call handling.</li>
+<li><strong>Day 5:</strong> Make sure every missed call and form submission gets logged and answered.</li>
+<li><strong>Day 7:</strong> Put a monthly review on your calendar.</li>
+</ol>
+
+<p>Within 90 days you&rsquo;ll know more about your marketing than most of your competitors do. If you&rsquo;d like help making sure no lead falls through while you build the habit, our <a href="/free-assessment">free assessment</a> looks at how many calls and leads you&rsquo;re losing today, and our <a href="/pricing">pricing page</a> shows how a done-for-you setup works.</p>
+
+<blockquote>
+<p>You don&rsquo;t need more marketing. You need to know which marketing is already working, and make sure none of those leads get away.</p>
+</blockquote>
+`,
+    faqs: [
+      {
+        question: "What is the easiest way for a contractor to track lead sources?",
+        answer:
+          "Start with two habits: give each major marketing source its own tracking phone number, and ask every caller how they heard about you. Log each lead with its source in one simple spreadsheet or CRM. That alone covers most of what you need.",
+      },
+      {
+        question: "Do call tracking numbers hurt my Google Business Profile?",
+        answer:
+          "They can if used as the primary number. Keep your main business number as the primary on your Google Business Profile and add the tracking number as an additional one so your business information stays consistent.",
+      },
+      {
+        question: "How long should I test a marketing source before cutting it?",
+        answer:
+          "Give most paid sources 60 to 90 days of data unless the results are clearly terrible. Slower channels like local SEO and reviews can take longer to show results.",
+      },
+      {
+        question: "What is a good cost per won job for a contractor?",
+        answer:
+          "It depends on your average job value and margin. A common rule of thumb is to question any source where the cost to win one job is above roughly 15% to 20% of the average job value. A $9,000 roof can support a much higher cost than a $180 drain cleaning.",
+      },
+      {
+        question: "How do I track referrals and word of mouth?",
+        answer:
+          "Ask every new customer how they found you and log the answer using a fixed list, such as referral, Google, truck or sign, and directory. Referrals often close best and cost the least, so they are worth counting.",
+      },
+      {
+        question: "Can automation track lead sources for me?",
+        answer:
+          "Yes. A system that answers or texts back every inquiry, asks how the person found you, and tags the source in your CRM removes the manual data entry and makes sure missed calls are counted too.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
